@@ -1,4 +1,6 @@
+
 package com.example.virtulcat
+
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -21,18 +23,16 @@ import androidx.compose.ui.unit.dp
 @Composable
 fun CatListScreen(
     cats: List<Cat>,
-    onCatClick: (String) -> Unit,
+    onCatClick: (Int) -> Unit,
     onAddCat: () -> Unit,
-    onRemoveCat: (String) -> Unit
+    onRemoveCat: (Int) -> Unit
 ) {
     Column(
         modifier = Modifier
             .fillMaxSize()
             .padding(16.dp)
     ) {
-        Text(
-            text = "Мои коты"
-        )
+        Text("Мои коты")
 
         Button(
             onClick = onAddCat,
@@ -48,7 +48,7 @@ fun CatListScreen(
         ) {
             items(
                 items = cats,
-                key = { it.id}
+                key = { it.id }
             ) { cat ->
 
                 val state = getCatState(cat)
@@ -63,7 +63,7 @@ fun CatListScreen(
                     modifier = Modifier
                         .fillMaxWidth()
                         .clickable {
-                            onCatClick(cat.name)
+                            onCatClick(cat.id)
                         },
                     colors = CardDefaults.cardColors(
                         containerColor = if (isBadState) {
@@ -91,7 +91,7 @@ fun CatListScreen(
 
                         Button(
                             onClick = {
-                                onRemoveCat(cat.name)
+                                onRemoveCat(cat.id)
                             }
                         ) {
                             Text("Удалить")
