@@ -1,0 +1,1261 @@
+Initialized native services in: C:\Users\annam\.gradle\native
+Initialized jansi services in: C:\Users\annam\.gradle\native
+
+Welcome to Gradle 9.6.0!
+
+Here are the highlights of this release:
+ - Improved Configuration Cache hit rates
+ - Additional CLI rendering options
+ - Important project hierarchy lookup deprecations
+
+For more details see https://docs.gradle.org/9.6.0/release-notes.html
+
+The client will now receive all logging from the daemon (pid: 20784). The daemon log file: C:\Users\annam\.gradle\daemon\9.6.0\daemon-20784.out.log
+Starting 5th build in daemon [uptime: 4 mins 30.417 secs, performance: 99%, GC rate: 0.00/s, heap usage: 0% of 2 GiB]
+Using 12 worker leases.
+Operational build model parameters: {cachingModelBuilding=false, configurationCache=true, configurationCacheDisabledReason=null, configurationCacheParallelLoad=true, configurationCacheParallelStore=false, configureOnDemand=false, invalidateCoupledProjects=false, isolatedProjects=false, isolatedProjectsDiagnostics=false, modelAsProjectDependency=false, modelBuilding=false, parallelModelBuilding=false, parallelProjectConfiguration=false, parallelProjectExecution=false, resilientModelBuilding=false, vintage=false}
+Encryption key source: default Gradle keystore (pkcs12)
+Now considering [D:\unity\Android-Homework] as hierarchies to watch
+Calculating task graph as configuration cache cannot be reused because init script '..\..\..\C:\Users\annam\AppData\Local\Temp\ijMapper1.gradle' and 3 more have been removed.
+Now considering [D:\unity\Android-Homework] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Resolved plugin [id: 'org.gradle.toolchains.foojay-resolver-convention', version: '1.0.0']
+Settings evaluated using settings file 'D:\unity\Android-Homework\settings.gradle.kts'.
+Projects loaded. Root project using build file 'D:\unity\Android-Homework\build.gradle.kts'.
+Included projects: [root project 'VirtulCat', project ':app']
+
+> Configure project :
+Evaluating root project 'VirtulCat' using build file 'D:\unity\Android-Homework\build.gradle.kts'.
+Resolved plugin [id: 'com.android.application', version: '9.4.1', apply: false]
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.compose', version: '2.2.10', apply: false]
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.serialization', version: '2.2.10', apply: false]
+Resolved plugin [id: 'com.google.devtools.ksp', version: '2.3.4', apply: false]
+Resolved plugin [id: 'com.google.dagger.hilt.android', version: '2.59.2', apply: false]
+
+> Configure project :app
+Evaluating project ':app' using build file 'D:\unity\Android-Homework\app\build.gradle.kts'.
+Resolved plugin [id: 'com.android.application', version: '9.4.1']
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.compose', version: '2.2.10']
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.serialization', version: '2.2.10']
+Resolved plugin [id: 'com.google.devtools.ksp']
+Resolved plugin [id: 'com.google.dagger.hilt.android']
+Build 57553fb3-c364-4c2a-8c82-7e24b4e62484 is started
+Using default execution profile
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+All projects evaluated.
+Task path ':app:assembleNormalDebug' matched project ':app'
+Task name matched 'assembleNormalDebug'
+Selected primary task 'assembleNormalDebug' from project :app
+Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :app:compileNormalDebugKotlin
+Tasks to be executed: [task ':app:preBuild', task ':app:preNormalDebugBuild', task ':app:mergeNormalDebugNativeDebugMetadata', task ':app:generateNormalDebugBuildConfig', task ':app:generateNormalDebugResources', task ':app:packageNormalDebugResources', task ':app:processNormalDebugNavigationResources', task ':app:parseNormalDebugLocalResources', task ':app:generateNormalDebugRFile', task ':app:kspNormalDebugKotlin', task ':app:compileNormalDebugKotlin', task ':app:javaPreCompileNormalDebug', task ':app:compileNormalDebugJavaWithJavac', task ':app:generateNormalDebugAssets', task ':app:mergeNormalDebugAssets', task ':app:compressNormalDebugAssets', task ':app:generateNormalDebugGlobalSynthetics', task ':app:checkNormalDebugDuplicateClasses', task ':app:desugarNormalDebugFileDependencies', task ':app:mergeExtDexNormalDebug', task ':app:mergeLibDexNormalDebug', task ':app:processNormalDebugJavaRes', task ':app:mergeNormalDebugJavaResource', task ':app:hiltSyncNormalDebug', task ':app:hiltAggregateDepsNormalDebug', task ':app:hiltJavaCompileNormalDebug', task ':app:checkNormalDebugAarMetadata', task ':app:mapNormalDebugSourceSetPaths', task ':app:compileNormalDebugNavigationResources', task ':app:mergeNormalDebugResources', task ':app:createNormalDebugCompatibleScreenManifests', task ':app:extractDeepLinksNormalDebug', task ':app:processNormalDebugMainManifest', task ':app:processNormalDebugManifest', task ':app:processNormalDebugManifestForPackage', task ':app:processNormalDebugResources', task ':app:transformNormalDebugClassesWithAsm', task ':app:dexBuilderNormalDebug', task ':app:mergeProjectDexNormalDebug', task ':app:mergeNormalDebugJniLibFolders', task ':app:mergeNormalDebugNativeLibs', task ':app:stripNormalDebugDebugSymbols', task ':app:validateSigningNormalDebug', task ':app:writeNormalDebugAppMetadata', task ':app:writeNormalDebugSigningConfigVersions', task ':app:packageNormalDebug', task ':app:createNormalDebugApkListingFileRedirect', task ':app:assembleNormalDebug']
+Tasks that were excluded: []
+Build 57553fb3-c364-4c2a-8c82-7e24b4e62484 is closed
+Ignoring listeners of task graph ready event, as this build (:) has already executed work.
+Resolve mutations for :app:preBuild (Thread[#227,Execution worker,5,main]) started.
+Resolve mutations for :app:generateNormalDebugAssets (Thread[#230,Execution worker Thread 4,5,main]) started.
+:app:generateNormalDebugAssets (Thread[#230,Execution worker Thread 4,5,main]) started.
+:app:preBuild (Thread[#227,Execution worker,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+
+> Task :app:generateNormalDebugAssets UP-TO-DATE
+Skipping task ':app:generateNormalDebugAssets' as it has no actions.
+Resolve mutations for :app:preNormalDebugBuild (Thread[#227,Execution worker,5,main]) started.
+:app:preNormalDebugBuild (Thread[#227,Execution worker,5,main]) started.
+
+> Task :app:preNormalDebugBuild UP-TO-DATE
+Skipping task ':app:preNormalDebugBuild' as it has no actions.
+Resolve mutations for :app:mergeNormalDebugNativeDebugMetadata (Thread[#227,Execution worker,5,main]) started.
+Resolve mutations for :app:generateNormalDebugBuildConfig (Thread[#230,Execution worker Thread 4,5,main]) started.
+Resolve mutations for :app:generateNormalDebugResources (Thread[#226,included builds,5,main]) started.
+Resolve mutations for :app:processNormalDebugNavigationResources (Thread[#233,Execution worker Thread 7,5,main]) started.
+:app:mergeNormalDebugNativeDebugMetadata (Thread[#227,Execution worker,5,main]) started.
+Resolve mutations for :app:javaPreCompileNormalDebug (Thread[#228,Execution worker Thread 2,5,main]) started.
+:app:generateNormalDebugResources (Thread[#226,included builds,5,main]) started.
+:app:javaPreCompileNormalDebug (Thread[#228,Execution worker Thread 2,5,main]) started.
+:app:processNormalDebugNavigationResources (Thread[#233,Execution worker Thread 7,5,main]) started.
+Resolve mutations for :app:mergeNormalDebugAssets (Thread[#229,Execution worker Thread 3,5,main]) started.
+Resolve mutations for :app:generateNormalDebugGlobalSynthetics (Thread[#232,Execution worker Thread 6,5,main]) started.
+:app:mergeNormalDebugAssets (Thread[#229,Execution worker Thread 3,5,main]) started.
+Resolve mutations for :app:checkNormalDebugDuplicateClasses (Thread[#231,Execution worker Thread 5,5,main]) started.
+
+> Task :app:mergeNormalDebugNativeDebugMetadata NO-SOURCE
+Skipping task ':app:mergeNormalDebugNativeDebugMetadata' as it has no source files and no previous output files.
+:app:checkNormalDebugDuplicateClasses (Thread[#227,Execution worker,5,main]) started.
+
+> Task :app:javaPreCompileNormalDebug UP-TO-DATE
+Caching disabled for task ':app:javaPreCompileNormalDebug' because:
+  Build cache is disabled
+Skipping task ':app:javaPreCompileNormalDebug' as it is up-to-date.
+Resolve mutations for :app:checkNormalDebugAarMetadata (Thread[#228,Execution worker Thread 2,5,main]) started.
+Resolve mutations for :app:desugarNormalDebugFileDependencies (Thread[#235,Execution worker Thread 9,5,main]) started.
+Resolve mutations for :app:mapNormalDebugSourceSetPaths (Thread[#236,Execution worker Thread 10,5,main]) started.
+:app:checkNormalDebugAarMetadata (Thread[#228,Execution worker Thread 2,5,main]) started.
+:app:desugarNormalDebugFileDependencies (Thread[#235,Execution worker Thread 9,5,main]) started.
+Resolve mutations for :app:createNormalDebugCompatibleScreenManifests (Thread[#237,Execution worker Thread 11,5,main]) started.
+
+> Task :app:generateNormalDebugResources UP-TO-DATE
+Caching disabled for task ':app:generateNormalDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:generateNormalDebugResources' as it is up-to-date.
+Resolve mutations for :app:extractDeepLinksNormalDebug (Thread[#234,Execution worker Thread 8,5,main]) started.
+Resolve mutations for :app:packageNormalDebugResources (Thread[#226,included builds,5,main]) started.
+:app:generateNormalDebugBuildConfig (Thread[#230,Execution worker Thread 4,5,main]) started.
+:app:generateNormalDebugGlobalSynthetics (Thread[#232,Execution worker Thread 6,5,main]) started.
+Resolve mutations for :app:mergeNormalDebugResources (Thread[#231,Execution worker Thread 5,5,main]) started.
+:app:mapNormalDebugSourceSetPaths (Thread[#236,Execution worker Thread 10,5,main]) started.
+:app:createNormalDebugCompatibleScreenManifests (Thread[#237,Execution worker Thread 11,5,main]) started.
+:app:extractDeepLinksNormalDebug (Thread[#234,Execution worker Thread 8,5,main]) started.
+:app:packageNormalDebugResources (Thread[#226,included builds,5,main]) started.
+:app:mergeNormalDebugResources (Thread[#231,Execution worker Thread 5,5,main]) started.
+
+> Task :app:createNormalDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createNormalDebugCompatibleScreenManifests' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:createNormalDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:mergeNormalDebugJniLibFolders (Thread[#237,Execution worker Thread 11,5,main]) started.
+:app:mergeNormalDebugJniLibFolders (Thread[#237,Execution worker Thread 11,5,main]) started.
+
+> Task :app:extractDeepLinksNormalDebug UP-TO-DATE
+Caching disabled for task ':app:extractDeepLinksNormalDebug' because:
+  Build cache is disabled
+Skipping task ':app:extractDeepLinksNormalDebug' as it is up-to-date.
+
+> Task :app:desugarNormalDebugFileDependencies UP-TO-DATE
+Caching disabled for task ':app:desugarNormalDebugFileDependencies' because:
+  Build cache is disabled
+Skipping task ':app:desugarNormalDebugFileDependencies' as it is up-to-date.
+Resolve mutations for :app:processNormalDebugMainManifest (Thread[#234,Execution worker Thread 8,5,main]) started.
+Resolve mutations for :app:validateSigningNormalDebug (Thread[#235,Execution worker Thread 9,5,main]) started.
+:app:validateSigningNormalDebug (Thread[#235,Execution worker Thread 9,5,main]) started.
+
+> Task :app:generateNormalDebugBuildConfig UP-TO-DATE
+Caching disabled for task ':app:generateNormalDebugBuildConfig' because:
+  Build cache is disabled
+Skipping task ':app:generateNormalDebugBuildConfig' as it is up-to-date.
+
+> Task :app:mapNormalDebugSourceSetPaths UP-TO-DATE
+Caching disabled for task ':app:mapNormalDebugSourceSetPaths' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:mapNormalDebugSourceSetPaths' as it is up-to-date.
+:app:processNormalDebugMainManifest (Thread[#230,Execution worker Thread 4,5,main]) started.
+Resolve mutations for :app:writeNormalDebugSigningConfigVersions (Thread[#234,Execution worker Thread 8,5,main]) started.
+
+> Task :app:generateNormalDebugGlobalSynthetics UP-TO-DATE
+Caching disabled for task ':app:generateNormalDebugGlobalSynthetics' because:
+  Build cache is disabled
+Skipping task ':app:generateNormalDebugGlobalSynthetics' as it is up-to-date.
+Resolve mutations for :app:writeNormalDebugAppMetadata (Thread[#236,Execution worker Thread 10,5,main]) started.
+:app:writeNormalDebugSigningConfigVersions (Thread[#234,Execution worker Thread 8,5,main]) started.
+
+> Task :app:packageNormalDebugResources UP-TO-DATE
+Caching disabled for task ':app:packageNormalDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:packageNormalDebugResources' as it is up-to-date.
+:app:writeNormalDebugAppMetadata (Thread[#236,Execution worker Thread 10,5,main]) started.
+
+> Task :app:validateSigningNormalDebug UP-TO-DATE
+Caching disabled for task ':app:validateSigningNormalDebug' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:validateSigningNormalDebug' as it is up-to-date.
+
+> Task :app:writeNormalDebugSigningConfigVersions UP-TO-DATE
+Caching disabled for task ':app:writeNormalDebugSigningConfigVersions' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:writeNormalDebugSigningConfigVersions' as it is up-to-date.
+
+> Task :app:mergeNormalDebugJniLibFolders UP-TO-DATE
+Caching disabled for task ':app:mergeNormalDebugJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':app:mergeNormalDebugJniLibFolders' as it is up-to-date.
+Resolve mutations for :app:mergeNormalDebugNativeLibs (Thread[#237,Execution worker Thread 11,5,main]) started.
+
+> Task :app:checkNormalDebugDuplicateClasses UP-TO-DATE
+Caching disabled for task ':app:checkNormalDebugDuplicateClasses' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:checkNormalDebugDuplicateClasses' as it is up-to-date.
+:app:mergeNormalDebugNativeLibs (Thread[#237,Execution worker Thread 11,5,main]) started.
+Resolve mutations for :app:mergeExtDexNormalDebug (Thread[#227,Execution worker,5,main]) started.
+Resolve mutations for :app:mergeLibDexNormalDebug (Thread[#234,Execution worker Thread 8,5,main]) started.
+
+> Task :app:mergeNormalDebugAssets UP-TO-DATE
+Caching disabled for task ':app:mergeNormalDebugAssets' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':app:mergeNormalDebugAssets' as it is up-to-date.
+
+> Task :app:writeNormalDebugAppMetadata UP-TO-DATE
+Caching disabled for task ':app:writeNormalDebugAppMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:writeNormalDebugAppMetadata' as it is up-to-date.
+Resolve mutations for :app:compressNormalDebugAssets (Thread[#229,Execution worker Thread 3,5,main]) started.
+:app:mergeExtDexNormalDebug (Thread[#227,Execution worker,5,main]) started.
+:app:compressNormalDebugAssets (Thread[#229,Execution worker Thread 3,5,main]) started.
+:app:mergeLibDexNormalDebug (Thread[#234,Execution worker Thread 8,5,main]) started.
+
+> Task :app:compressNormalDebugAssets UP-TO-DATE
+Caching disabled for task ':app:compressNormalDebugAssets' because:
+  Build cache is disabled
+Skipping task ':app:compressNormalDebugAssets' as it is up-to-date.
+
+> Task :app:mergeLibDexNormalDebug UP-TO-DATE
+Caching disabled for task ':app:mergeLibDexNormalDebug' because:
+  Build cache is disabled
+Skipping task ':app:mergeLibDexNormalDebug' as it is up-to-date.
+
+> Task :app:checkNormalDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':app:checkNormalDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:checkNormalDebugAarMetadata' as it is up-to-date.
+
+> Task :app:mergeNormalDebugResources UP-TO-DATE
+Caching disabled for task ':app:mergeNormalDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:mergeNormalDebugResources' as it is up-to-date.
+
+> Task :app:processNormalDebugNavigationResources UP-TO-DATE
+Caching disabled for task ':app:processNormalDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':app:processNormalDebugNavigationResources' as it is up-to-date.
+Resolve mutations for :app:parseNormalDebugLocalResources (Thread[#233,Execution worker Thread 7,5,main]) started.
+Resolve mutations for :app:compileNormalDebugNavigationResources (Thread[#231,Execution worker Thread 5,5,main]) started.
+:app:parseNormalDebugLocalResources (Thread[#231,Execution worker Thread 5,5,main]) started.
+:app:compileNormalDebugNavigationResources (Thread[#228,Execution worker Thread 2,5,main]) started.
+
+> Task :app:mergeNormalDebugNativeLibs UP-TO-DATE
+Caching disabled for task ':app:mergeNormalDebugNativeLibs' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:mergeNormalDebugNativeLibs' as it is up-to-date.
+
+> Task :app:compileNormalDebugNavigationResources UP-TO-DATE
+Caching disabled for task ':app:compileNormalDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':app:compileNormalDebugNavigationResources' as it is up-to-date.
+Resolve mutations for :app:stripNormalDebugDebugSymbols (Thread[#237,Execution worker Thread 11,5,main]) started.
+
+> Task :app:mergeExtDexNormalDebug UP-TO-DATE
+Caching disabled for task ':app:mergeExtDexNormalDebug' because:
+  Build cache is disabled
+Skipping task ':app:mergeExtDexNormalDebug' as it is up-to-date.
+:app:stripNormalDebugDebugSymbols (Thread[#237,Execution worker Thread 11,5,main]) started.
+
+> Task :app:parseNormalDebugLocalResources UP-TO-DATE
+Caching disabled for task ':app:parseNormalDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':app:parseNormalDebugLocalResources' as it is up-to-date.
+Resolve mutations for :app:generateNormalDebugRFile (Thread[#231,Execution worker Thread 5,5,main]) started.
+:app:generateNormalDebugRFile (Thread[#231,Execution worker Thread 5,5,main]) started.
+
+> Task :app:stripNormalDebugDebugSymbols UP-TO-DATE
+Caching disabled for task ':app:stripNormalDebugDebugSymbols' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:stripNormalDebugDebugSymbols' as it is up-to-date.
+
+> Task :app:generateNormalDebugRFile UP-TO-DATE
+Caching disabled for task ':app:generateNormalDebugRFile' because:
+  Build cache is disabled
+Skipping task ':app:generateNormalDebugRFile' as it is up-to-date.
+Resolve mutations for :app:kspNormalDebugKotlin (Thread[#231,Execution worker Thread 5,5,main]) started.
+:app:kspNormalDebugKotlin (Thread[#231,Execution worker Thread 5,5,main]) started.
+
+> Task :app:processNormalDebugMainManifest
+Caching disabled for task ':app:processNormalDebugMainManifest' because:
+  Build cache is disabled
+Task ':app:processNormalDebugMainManifest' is not up-to-date because:
+  Value of input property 'optionalFeatures' has changed for task ':app:processNormalDebugMainManifest'
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\407cf3070c73ae0e3eec187a98eaae3e\transformed\hilt-android-2.59.2\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\5854b99c56a522dcabf267daca8a6fee\transformed\fragment-1.5.1\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\3eb04a24c200d0166483f06b6d80eba4\transformed\navigation3-runtime\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\8e11aacfbaa467104247585909c28069\transformed\navigation3-ui\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\ead83ef5998eb6ef3469aaca49bb1312\transformed\coil-compose-2.7.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\39dbfb30f1e4adfc7ba264e3d3f6318a\transformed\coil-compose-base-2.7.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\a517cf431826fa8a37f7ac8f2b0e893f\transformed\foundation-layout\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\a173f3058a74a816c9c50dc5217ee4dd\transformed\material-ripple\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\94a8647664bc51f4b865b227ac8fc140\transformed\foundation\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\994778d83123c7d5fcb0c4c4292de5d9\transformed\animation-core\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\439f2ab958f7044b2595090043036d91\transformed\animation\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\272274417d944186444050730ad146bb\transformed\ui-tooling-data\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\97074a319dbb433132159cd86cef8f8f\transformed\ui-tooling-preview\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\e8406f845d8763313c0d9f2d1e3781af\transformed\ui-geometry\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\6e3a6a606c2058688c9982349cbca3a4\transformed\ui-util\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\936180b581609d8d11a8f5c357e9f522\transformed\ui-unit\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\0ee3b021eb4428dc30dd81036f8fde73\transformed\ui-text\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\bebb7ffc9222e926d6e3175674039039\transformed\ui-graphics\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\aa7e9b18c9efd70e83d80c46351e3696\transformed\ui-tooling\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\f63cb99bffb88ba34a3bcef66ff3204b\transformed\material3\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\c33292207a94065bb4dd0efd86d112b9\transformed\coil-2.7.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\0f2949261b7219217f4141edaf0646b6\transformed\coil-base-2.7.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\9f8860f8a5bbbffc05a684701f7089d9\transformed\transition-1.6.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\6fd53740c2da8e5b81a55b5eafffa8a5\transformed\dynamicanimation-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\2794168c6f8364815b1b78228de997e3\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\1588faa6eac53d53f536791cbd00cdb7\transformed\loader-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\9117720ca105902f26a34fc42df8d47a\transformed\activity-ktx-1.13.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\fe7b484d3449a9bfe96352d2444209ac\transformed\emoji2-1.4.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\b8067133d08dde6254ae560de3d06303\transformed\lifecycle-process-2.11.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\658ed649968b70bce9a5511b69f79eb0\transformed\lifecycle-livedata-core-ktx-2.11.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\7c4e64a49dc4f924e01a70e8a1db2d89\transformed\lifecycle-viewmodel-ktx-2.11.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\188113f597bd696397a450f55df9a918\transformed\lifecycle-livedata-2.11.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\9fe3a42a29a3407c8c58bc8083566189\transformed\lifecycle-viewmodel-2.11.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\029854d5d2e87ab421dcd75d0849cd5c\transformed\lifecycle-viewmodel\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\ffc5a3487a49a34738eed1a2b0fe894a\transformed\savedstate-ktx-1.4.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\dec566dadb1e07be78bdfa7dae5bfd03\transformed\savedstate\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\21cb5507aaecdaea169d82fb816d2245\transformed\savedstate-compose\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\4957ebb68e69be4b44b5d939ca4553dd\transformed\navigationevent\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\4979e2afad6ae45a36dbe747a6fc053e\transformed\navigationevent-compose\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\69ae8a390c2ad9330dc2e2b1ede565b2\transformed\runtime-retain\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\5f2a696dd6892c0ff8226b35c35259d6\transformed\runtime-annotation\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\479702100f007a84defd7ac731aa371a\transformed\runtime\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\9ba2e993c620402c195153d09ceb7ba3\transformed\runtime-saveable\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\305fb0fcdf50aa852249c8e5f7978613\transformed\lifecycle-runtime-compose\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\a6899c324c9303e4629c5e4bfd0d26b3\transformed\lifecycle-viewmodel-savedstate\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\6bf0b24030125d80d8865b627e1afd45\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\6419510b53a6f5aeed31b4caf13c0b69\transformed\core-ktx-1.19.1\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\f804ae934454ed9b3083e87da433ebf4\transformed\viewpager-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\4890bc1e8e45a6f6923e0998e16dbcc5\transformed\appcompat-resources-1.6.1\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\bf47d7c1bbde003ad03541d6ff2af31c\transformed\customview-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\dfb3a6c3ea7e383154a051ac4fc0ea99\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\070e971bc0aa4be37b8baaf020ab5a3e\transformed\vectordrawable-1.1.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\585e5b9cb24638a256f6102e5c7b84fb\transformed\autofill-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\2be493c812992d857c9dd5aaf3cab10d\transformed\window-core\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\d30b873516b3fa2a8f3c55cb62fce25f\transformed\window-1.5.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\35cce91c5c6dade0f511e1161a55d2bc\transformed\graphics-path-1.0.1\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\bb32159302623333925eeb98bc3ce669\transformed\core-1.19.1\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\8a9fa39c5401ac88862e3015c856fb68\transformed\lifecycle-runtime\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\5749ccfe4c4907f7bc691c143bcf576b\transformed\lifecycle-livedata-core-2.11.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\e1c867a197eb2593acb188c2cbb5b735\transformed\lifecycle-viewmodel-navigation3\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\29ae48cf8020dc90631a09802760b14f\transformed\lifecycle-runtime-ktx\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\a081aa4468da7cea676a18836be81ba2\transformed\lifecycle-viewmodel-compose\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\827ad886fb6995f754abf08df00393ba\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\cef2033a2bfd9bf0d27b1bff26564020\transformed\ui\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\2a5f980b0a572ee54231983be8e07de3\transformed\ui-test-manifest-1.11.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\5056cbcc67c72332619bbdc4fad9b570\transformed\activity-1.13.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\74a2cc573eedee94664d9b6426571e52\transformed\activity-compose-1.13.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\8a15e38fbf49f66335a4c7388fc55ef7\transformed\room-runtime\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\46da4b0d4e5f3acaa97ff513fc3f6060\transformed\room-ktx-2.8.4\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\22777d38584c20ecdecd55f9d4508d21\transformed\core-viewtree-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\89b75dabbf48b502b0cb41ca4389d10a\transformed\annotation-experimental-1.5.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\4463b28ba0211a3d5f92a728438796bc\transformed\startup-runtime-1.1.1\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\cd257cfb2ee60093df6b987e473c8978\transformed\tracing-1.2.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\358aace640060869fae09d93f89db957\transformed\interpolator-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\9d97ee28b4e320f431f6b5c966bc4c74\transformed\versionedparcelable-1.1.1\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\190e44d48deb89e6a588695bdbd17d38\transformed\core-runtime-2.2.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\e783ace2f881587041dcc2855a79b8e9\transformed\exifinterface-1.3.7\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\da50686b185ab7f39f8ac5acf0fa8a90\transformed\sqlite-framework\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\5c0a3247ed825b18d73c28226bee11fa\transformed\sqlite\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\943d6d161814fa7536ee2a9edc7b0926\transformed\documentfile-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\ed7f0a4a4cf8a5c30ed31acf729c0358\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\650f38ba9c9b71fa3fd8319f826e02dd\transformed\print-1.0.0\AndroidManifest.xml
+Loading library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\429b3814ba2cec946cbb0559b5aa0b6c\transformed\dagger-lint-aar-2.59.2\AndroidManifest.xml
+Merging main manifest D:\unity\Android-Homework\app\src\main\AndroidManifest.xml
+
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\407cf3070c73ae0e3eec187a98eaae3e\transformed\hilt-android-2.59.2\AndroidManifest.xml
+Merging manifest with lower [com.google.dagger:hilt-android:2.59.2] AndroidManifest.xml:16:1-19:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.google.dagger:hilt-android:2.59.2] AndroidManifest.xml:18:3-42
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\5854b99c56a522dcabf267daca8a6fee\transformed\fragment-1.5.1\AndroidManifest.xml
+Merging manifest with lower [androidx.fragment:fragment:1.5.1] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.fragment:fragment:1.5.1] AndroidManifest.xml:20:5-22:41
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\3eb04a24c200d0166483f06b6d80eba4\transformed\navigation3-runtime\AndroidManifest.xml
+Merging manifest with lower [androidx.navigation3:navigation3-runtime-android:1.2.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.navigation3:navigation3-runtime-android:1.2.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\8e11aacfbaa467104247585909c28069\transformed\navigation3-ui\AndroidManifest.xml
+Merging manifest with lower [androidx.navigation3:navigation3-ui-android:1.2.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.navigation3:navigation3-ui-android:1.2.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\ead83ef5998eb6ef3469aaca49bb1312\transformed\coil-compose-2.7.0\AndroidManifest.xml
+Merging manifest with lower [io.coil-kt:coil-compose:2.7.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [io.coil-kt:coil-compose:2.7.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\39dbfb30f1e4adfc7ba264e3d3f6318a\transformed\coil-compose-base-2.7.0\AndroidManifest.xml
+Merging manifest with lower [io.coil-kt:coil-compose-base:2.7.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [io.coil-kt:coil-compose-base:2.7.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\a517cf431826fa8a37f7ac8f2b0e893f\transformed\foundation-layout\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.foundation:foundation-layout-android:1.10.4] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.foundation:foundation-layout-android:1.10.4] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\a173f3058a74a816c9c50dc5217ee4dd\transformed\material-ripple\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.material:material-ripple-android:1.10.4] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.material:material-ripple-android:1.10.4] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\94a8647664bc51f4b865b227ac8fc140\transformed\foundation\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.foundation:foundation-android:1.10.4] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.foundation:foundation-android:1.10.4] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\994778d83123c7d5fcb0c4c4292de5d9\transformed\animation-core\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.animation:animation-core-android:1.10.4] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.animation:animation-core-android:1.10.4] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\439f2ab958f7044b2595090043036d91\transformed\animation\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.animation:animation-android:1.10.4] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.animation:animation-android:1.10.4] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\272274417d944186444050730ad146bb\transformed\ui-tooling-data\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-tooling-data-android:1.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-tooling-data-android:1.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\97074a319dbb433132159cd86cef8f8f\transformed\ui-tooling-preview\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-tooling-preview-android:1.11.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-tooling-preview-android:1.11.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\e8406f845d8763313c0d9f2d1e3781af\transformed\ui-geometry\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-geometry-android:1.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-geometry-android:1.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\6e3a6a606c2058688c9982349cbca3a4\transformed\ui-util\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-util-android:1.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-util-android:1.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\936180b581609d8d11a8f5c357e9f522\transformed\ui-unit\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-unit-android:1.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-unit-android:1.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\0ee3b021eb4428dc30dd81036f8fde73\transformed\ui-text\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-text-android:1.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-text-android:1.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\bebb7ffc9222e926d6e3175674039039\transformed\ui-graphics\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-graphics-android:1.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-graphics-android:1.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\aa7e9b18c9efd70e83d80c46351e3696\transformed\ui-tooling\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-tooling-android:1.11.0] AndroidManifest.xml:17:1-28:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-tooling-android:1.11.0] AndroidManifest.xml:20:5-44
+application defined in both files...
+Merging application with lower [androidx.compose.ui:ui-tooling-android:1.11.0] AndroidManifest.xml:22:5-26:19
+Adopted [activity: null]
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\f63cb99bffb88ba34a3bcef66ff3204b\transformed\material3\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.material3:material3-android:1.4.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.material3:material3-android:1.4.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\c33292207a94065bb4dd0efd86d112b9\transformed\coil-2.7.0\AndroidManifest.xml
+Merging manifest with lower [io.coil-kt:coil:2.7.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [io.coil-kt:coil:2.7.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\0f2949261b7219217f4141edaf0646b6\transformed\coil-base-2.7.0\AndroidManifest.xml
+Merging manifest with lower [io.coil-kt:coil-base:2.7.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [io.coil-kt:coil-base:2.7.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\9f8860f8a5bbbffc05a684701f7089d9\transformed\transition-1.6.0\AndroidManifest.xml
+Merging manifest with lower [androidx.transition:transition:1.6.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.transition:transition:1.6.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\6fd53740c2da8e5b81a55b5eafffa8a5\transformed\dynamicanimation-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.dynamicanimation:dynamicanimation:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.dynamicanimation:dynamicanimation:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\2794168c6f8364815b1b78228de997e3\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.legacy:legacy-support-core-utils:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.legacy:legacy-support-core-utils:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\1588faa6eac53d53f536791cbd00cdb7\transformed\loader-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.loader:loader:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.loader:loader:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\9117720ca105902f26a34fc42df8d47a\transformed\activity-ktx-1.13.0\AndroidManifest.xml
+Merging manifest with lower [androidx.activity:activity-ktx:1.13.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.activity:activity-ktx:1.13.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\fe7b484d3449a9bfe96352d2444209ac\transformed\emoji2-1.4.0\AndroidManifest.xml
+Merging manifest with lower [androidx.emoji2:emoji2:1.4.0] AndroidManifest.xml:17:1-35:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.emoji2:emoji2:1.4.0] AndroidManifest.xml:21:5-44
+application defined in both files...
+Merging application with lower [androidx.emoji2:emoji2:1.4.0] AndroidManifest.xml:23:5-33:19
+Adopted [provider: null]
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\b8067133d08dde6254ae560de3d06303\transformed\lifecycle-process-2.11.0\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-process:2.11.0] AndroidManifest.xml:17:1-35:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-process:2.11.0] AndroidManifest.xml:21:5-44
+application defined in both files...
+Merging application with lower [androidx.lifecycle:lifecycle-process:2.11.0] AndroidManifest.xml:23:5-33:19
+provider#androidx.startup.InitializationProvider defined in both files...
+Merging provider#androidx.startup.InitializationProvider with lower [androidx.lifecycle:lifecycle-process:2.11.0] AndroidManifest.xml:24:9-32:20
+Adopted [meta-data: null]
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\658ed649968b70bce9a5511b69f79eb0\transformed\lifecycle-livedata-core-ktx-2.11.0\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-livedata-core-ktx:2.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-livedata-core-ktx:2.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\7c4e64a49dc4f924e01a70e8a1db2d89\transformed\lifecycle-viewmodel-ktx-2.11.0\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\188113f597bd696397a450f55df9a918\transformed\lifecycle-livedata-2.11.0\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-livedata:2.11.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-livedata:2.11.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\9fe3a42a29a3407c8c58bc8083566189\transformed\lifecycle-viewmodel-2.11.0\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-viewmodel:2.11.0] AndroidManifest.xml:2:1-5:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-viewmodel:2.11.0] AndroidManifest.xml:4:5-43
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\029854d5d2e87ab421dcd75d0849cd5c\transformed\lifecycle-viewmodel\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-viewmodel-android:2.11.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-viewmodel-android:2.11.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\ffc5a3487a49a34738eed1a2b0fe894a\transformed\savedstate-ktx-1.4.0\AndroidManifest.xml
+Merging manifest with lower [androidx.savedstate:savedstate-ktx:1.4.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.savedstate:savedstate-ktx:1.4.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\dec566dadb1e07be78bdfa7dae5bfd03\transformed\savedstate\AndroidManifest.xml
+Merging manifest with lower [androidx.savedstate:savedstate-android:1.4.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.savedstate:savedstate-android:1.4.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\21cb5507aaecdaea169d82fb816d2245\transformed\savedstate-compose\AndroidManifest.xml
+Merging manifest with lower [androidx.savedstate:savedstate-compose-android:1.4.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.savedstate:savedstate-compose-android:1.4.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\4957ebb68e69be4b44b5d939ca4553dd\transformed\navigationevent\AndroidManifest.xml
+Merging manifest with lower [androidx.navigationevent:navigationevent-android:1.1.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.navigationevent:navigationevent-android:1.1.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\4979e2afad6ae45a36dbe747a6fc053e\transformed\navigationevent-compose\AndroidManifest.xml
+Merging manifest with lower [androidx.navigationevent:navigationevent-compose-android:1.1.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.navigationevent:navigationevent-compose-android:1.1.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\69ae8a390c2ad9330dc2e2b1ede565b2\transformed\runtime-retain\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.runtime:runtime-retain-android:1.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.runtime:runtime-retain-android:1.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\5f2a696dd6892c0ff8226b35c35259d6\transformed\runtime-annotation\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.runtime:runtime-annotation-android:1.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.runtime:runtime-annotation-android:1.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\479702100f007a84defd7ac731aa371a\transformed\runtime\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.runtime:runtime-android:1.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.runtime:runtime-android:1.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\9ba2e993c620402c195153d09ceb7ba3\transformed\runtime-saveable\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.runtime:runtime-saveable-android:1.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.runtime:runtime-saveable-android:1.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\305fb0fcdf50aa852249c8e5f7978613\transformed\lifecycle-runtime-compose\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-runtime-compose-android:2.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-runtime-compose-android:2.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\a6899c324c9303e4629c5e4bfd0d26b3\transformed\lifecycle-viewmodel-savedstate\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\6bf0b24030125d80d8865b627e1afd45\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.customview:customview-poolingcontainer:1.0.0] AndroidManifest.xml:17:1-23:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.customview:customview-poolingcontainer:1.0.0] AndroidManifest.xml:20:5-21:38
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\6419510b53a6f5aeed31b4caf13c0b69\transformed\core-ktx-1.19.1\AndroidManifest.xml
+Merging manifest with lower [androidx.core:core-ktx:1.19.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.core:core-ktx:1.19.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\f804ae934454ed9b3083e87da433ebf4\transformed\viewpager-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.viewpager:viewpager:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.viewpager:viewpager:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\4890bc1e8e45a6f6923e0998e16dbcc5\transformed\appcompat-resources-1.6.1\AndroidManifest.xml
+Merging manifest with lower [androidx.appcompat:appcompat-resources:1.6.1] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.appcompat:appcompat-resources:1.6.1] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\bf47d7c1bbde003ad03541d6ff2af31c\transformed\customview-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.customview:customview:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.customview:customview:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\dfb3a6c3ea7e383154a051ac4fc0ea99\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml
+Merging manifest with lower [androidx.vectordrawable:vectordrawable-animated:1.1.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.vectordrawable:vectordrawable-animated:1.1.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\070e971bc0aa4be37b8baaf020ab5a3e\transformed\vectordrawable-1.1.0\AndroidManifest.xml
+Merging manifest with lower [androidx.vectordrawable:vectordrawable:1.1.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.vectordrawable:vectordrawable:1.1.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\585e5b9cb24638a256f6102e5c7b84fb\transformed\autofill-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.autofill:autofill:1.0.0] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.autofill:autofill:1.0.0] AndroidManifest.xml:20:5-22:41
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\2be493c812992d857c9dd5aaf3cab10d\transformed\window-core\AndroidManifest.xml
+Merging manifest with lower [androidx.window:window-core-android:1.5.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.window:window-core-android:1.5.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\d30b873516b3fa2a8f3c55cb62fce25f\transformed\window-1.5.0\AndroidManifest.xml
+Merging manifest with lower [androidx.window:window:1.5.0] AndroidManifest.xml:17:1-31:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.window:window:1.5.0] AndroidManifest.xml:20:5-44
+application defined in both files...
+Merging application with lower [androidx.window:window:1.5.0] AndroidManifest.xml:22:5-29:19
+Adopted [uses-library: null]
+Adopted [uses-library: null]
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\35cce91c5c6dade0f511e1161a55d2bc\transformed\graphics-path-1.0.1\AndroidManifest.xml
+Merging manifest with lower [androidx.graphics:graphics-path:1.0.1] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.graphics:graphics-path:1.0.1] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\bb32159302623333925eeb98bc3ce669\transformed\core-1.19.1\AndroidManifest.xml
+Merging manifest with lower [androidx.core:core:1.19.1] AndroidManifest.xml:17:1-30:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.core:core:1.19.1] AndroidManifest.xml:20:5-44
+Adopted [permission: null]
+Adopted [uses-permission: null]
+application defined in both files...
+Merging application with lower [androidx.core:core:1.19.1] AndroidManifest.xml:28:5-89
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\8a9fa39c5401ac88862e3015c856fb68\transformed\lifecycle-runtime\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-runtime-android:2.11.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-runtime-android:2.11.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\5749ccfe4c4907f7bc691c143bcf576b\transformed\lifecycle-livedata-core-2.11.0\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-livedata-core:2.11.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-livedata-core:2.11.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\e1c867a197eb2593acb188c2cbb5b735\transformed\lifecycle-viewmodel-navigation3\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-viewmodel-navigation3-android:2.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-viewmodel-navigation3-android:2.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\29ae48cf8020dc90631a09802760b14f\transformed\lifecycle-runtime-ktx\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\a081aa4468da7cea676a18836be81ba2\transformed\lifecycle-viewmodel-compose\AndroidManifest.xml
+Merging manifest with lower [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\827ad886fb6995f754abf08df00393ba\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml
+Merging manifest with lower [com.google.accompanist:accompanist-drawablepainter:0.32.0] AndroidManifest.xml:17:1-23:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.google.accompanist:accompanist-drawablepainter:0.32.0] AndroidManifest.xml:21:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\cef2033a2bfd9bf0d27b1bff26564020\transformed\ui\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-android:1.11.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-android:1.11.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\2a5f980b0a572ee54231983be8e07de3\transformed\ui-test-manifest-1.11.0\AndroidManifest.xml
+Merging manifest with lower [androidx.compose.ui:ui-test-manifest:1.11.0] AndroidManifest.xml:17:1-29:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.compose.ui:ui-test-manifest:1.11.0] AndroidManifest.xml:20:5-44
+application defined in both files...
+Merging application with lower [androidx.compose.ui:ui-test-manifest:1.11.0] AndroidManifest.xml:22:5-27:19
+Adopted [activity: null]
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\5056cbcc67c72332619bbdc4fad9b570\transformed\activity-1.13.0\AndroidManifest.xml
+Merging manifest with lower [androidx.activity:activity:1.13.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.activity:activity:1.13.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\74a2cc573eedee94664d9b6426571e52\transformed\activity-compose-1.13.0\AndroidManifest.xml
+Merging manifest with lower [androidx.activity:activity-compose:1.13.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.activity:activity-compose:1.13.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\8a15e38fbf49f66335a4c7388fc55ef7\transformed\room-runtime\AndroidManifest.xml
+Merging manifest with lower [androidx.room:room-runtime-android:2.8.4] AndroidManifest.xml:17:1-31:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.room:room-runtime-android:2.8.4] AndroidManifest.xml:21:5-44
+application defined in both files...
+Merging application with lower [androidx.room:room-runtime-android:2.8.4] AndroidManifest.xml:23:5-29:19
+Adopted [service: null]
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\46da4b0d4e5f3acaa97ff513fc3f6060\transformed\room-ktx-2.8.4\AndroidManifest.xml
+Merging manifest with lower [androidx.room:room-ktx:2.8.4] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.room:room-ktx:2.8.4] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\22777d38584c20ecdecd55f9d4508d21\transformed\core-viewtree-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.core:core-viewtree:1.0.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.core:core-viewtree:1.0.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\89b75dabbf48b502b0cb41ca4389d10a\transformed\annotation-experimental-1.5.0\AndroidManifest.xml
+Merging manifest with lower [androidx.annotation:annotation-experimental:1.5.0] AndroidManifest.xml:2:1-7:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.annotation:annotation-experimental:1.5.0] AndroidManifest.xml:5:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml
+Merging manifest with lower [androidx.profileinstaller:profileinstaller:1.4.0] AndroidManifest.xml:17:1-55:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.profileinstaller:profileinstaller:1.4.0] AndroidManifest.xml:21:5-44
+application defined in both files...
+Merging application with lower [androidx.profileinstaller:profileinstaller:1.4.0] AndroidManifest.xml:23:5-53:19
+provider#androidx.startup.InitializationProvider defined in both files...
+Merging provider#androidx.startup.InitializationProvider with lower [androidx.profileinstaller:profileinstaller:1.4.0] AndroidManifest.xml:24:9-32:20
+Adopted [meta-data: null]
+Adopted [receiver: null]
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\4463b28ba0211a3d5f92a728438796bc\transformed\startup-runtime-1.1.1\AndroidManifest.xml
+Merging manifest with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:17:1-33:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:21:5-23:41
+application defined in both files...
+Merging application with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:25:5-31:19
+provider#androidx.startup.InitializationProvider defined in both files...
+Merging provider#androidx.startup.InitializationProvider with lower [androidx.startup:startup-runtime:1.1.1] AndroidManifest.xml:26:9-30:34
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\cd257cfb2ee60093df6b987e473c8978\transformed\tracing-1.2.0\AndroidManifest.xml
+Merging manifest with lower [androidx.tracing:tracing:1.2.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.tracing:tracing:1.2.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\358aace640060869fae09d93f89db957\transformed\interpolator-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.interpolator:interpolator:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.interpolator:interpolator:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\9d97ee28b4e320f431f6b5c966bc4c74\transformed\versionedparcelable-1.1.1\AndroidManifest.xml
+Merging manifest with lower [androidx.versionedparcelable:versionedparcelable:1.1.1] AndroidManifest.xml:17:1-27:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.versionedparcelable:versionedparcelable:1.1.1] AndroidManifest.xml:20:5-22:41
+application defined in both files...
+Merging application with lower [androidx.versionedparcelable:versionedparcelable:1.1.1] AndroidManifest.xml:24:5-25:19
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\190e44d48deb89e6a588695bdbd17d38\transformed\core-runtime-2.2.0\AndroidManifest.xml
+Merging manifest with lower [androidx.arch.core:core-runtime:2.2.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.arch.core:core-runtime:2.2.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\e783ace2f881587041dcc2855a79b8e9\transformed\exifinterface-1.3.7\AndroidManifest.xml
+Merging manifest with lower [androidx.exifinterface:exifinterface:1.3.7] AndroidManifest.xml:17:1-24:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.exifinterface:exifinterface:1.3.7] AndroidManifest.xml:20:5-22:41
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\da50686b185ab7f39f8ac5acf0fa8a90\transformed\sqlite-framework\AndroidManifest.xml
+Merging manifest with lower [androidx.sqlite:sqlite-framework-android:2.6.2] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.sqlite:sqlite-framework-android:2.6.2] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\5c0a3247ed825b18d73c28226bee11fa\transformed\sqlite\AndroidManifest.xml
+Merging manifest with lower [androidx.sqlite:sqlite-android:2.6.2] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.sqlite:sqlite-android:2.6.2] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\943d6d161814fa7536ee2a9edc7b0926\transformed\documentfile-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.documentfile:documentfile:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.documentfile:documentfile:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\ed7f0a4a4cf8a5c30ed31acf729c0358\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\650f38ba9c9b71fa3fd8319f826e02dd\transformed\print-1.0.0\AndroidManifest.xml
+Merging manifest with lower [androidx.print:print:1.0.0] AndroidManifest.xml:17:1-22:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [androidx.print:print:1.0.0] AndroidManifest.xml:20:5-44
+Merging library manifest C:\Users\annam\.gradle\caches\9.6.0\transforms\429b3814ba2cec946cbb0559b5aa0b6c\transformed\dagger-lint-aar-2.59.2\AndroidManifest.xml
+Merging manifest with lower [com.google.dagger:dagger-lint-aar:2.59.2] AndroidManifest.xml:16:1-19:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.google.dagger:dagger-lint-aar:2.59.2] AndroidManifest.xml:18:3-42
+Merging result: SUCCESS
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.virtulcat"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="37" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:5:5-67
+11-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:5:22-64
+12
+13    <permission
+13-->[androidx.core:core:1.19.1] C:\Users\annam\.gradle\caches\9.6.0\transforms\bb32159302623333925eeb98bc3ce669\transformed\core-1.19.1\AndroidManifest.xml:22:5-24:47
+14        android:name="com.example.virtulcat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.19.1] C:\Users\annam\.gradle\caches\9.6.0\transforms\bb32159302623333925eeb98bc3ce669\transformed\core-1.19.1\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.19.1] C:\Users\annam\.gradle\caches\9.6.0\transforms\bb32159302623333925eeb98bc3ce669\transformed\core-1.19.1\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.example.virtulcat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.19.1] C:\Users\annam\.gradle\caches\9.6.0\transforms\bb32159302623333925eeb98bc3ce669\transformed\core-1.19.1\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.19.1] C:\Users\annam\.gradle\caches\9.6.0\transforms\bb32159302623333925eeb98bc3ce669\transformed\core-1.19.1\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:7:5-36:19
+20        android:name="com.example.virtulcat.VirtulCatApplication"
+20-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:8:9-45
+21        android:allowBackup="true"
+21-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:9:9-35
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.19.1] C:\Users\annam\.gradle\caches\9.6.0\transforms\bb32159302623333925eeb98bc3ce669\transformed\core-1.19.1\AndroidManifest.xml:28:18-86
+23        android:dataExtractionRules="@xml/data_extraction_rules"
+23-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:10:9-65
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+25-->INJECTED
+26        android:fullBackupContent="@xml/backup_rules"
+26-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:11:9-54
+27        android:icon="@mipmap/ic_launcher"
+27-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:12:9-43
+28        android:label="@string/app_name"
+28-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:13:9-41
+29        android:roundIcon="@mipmap/ic_launcher_round"
+29-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:14:9-54
+30        android:supportsRtl="true"
+30-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:15:9-35
+31        android:theme="@style/Theme.VirtulCat" >
+31-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:16:9-47
+32        <meta-data
+32-->INJECTED
+33            android:name="com.example.virtulcat.API_MODE"
+33-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:19:13-58
+34            android:value="normal" />
+34-->INJECTED
+35
+36        <activity
+36-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:22:9-34:20
+37            android:name="com.example.virtulcat.MainActivity"
+37-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:23:13-41
+38            android:exported="true"
+38-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:24:13-36
+39            android:label="@string/app_name"
+39-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:25:13-45
+40            android:theme="@style/Theme.VirtulCat"
+40-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:26:13-51
+41            android:windowSoftInputMode="adjustResize" >
+41-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:27:13-55
+42            <intent-filter>
+42-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:29:13-32:29
+43                <action android:name="android.intent.action.MAIN" />
+43-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:30:17-69
+43-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:30:25-66
+44
+45                <category android:name="android.intent.category.LAUNCHER" />
+45-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:31:17-77
+45-->D:\unity\Android-Homework\app\src\main\AndroidManifest.xml:31:27-74
+46            </intent-filter>
+47        </activity>
+48        <activity
+48-->[androidx.compose.ui:ui-tooling-android:1.11.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\aa7e9b18c9efd70e83d80c46351e3696\transformed\ui-tooling\AndroidManifest.xml:23:9-25:39
+49            android:name="androidx.compose.ui.tooling.PreviewActivity"
+49-->[androidx.compose.ui:ui-tooling-android:1.11.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\aa7e9b18c9efd70e83d80c46351e3696\transformed\ui-tooling\AndroidManifest.xml:24:13-71
+50            android:exported="true" />
+50-->[androidx.compose.ui:ui-tooling-android:1.11.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\aa7e9b18c9efd70e83d80c46351e3696\transformed\ui-tooling\AndroidManifest.xml:25:13-36
+51
+52        <provider
+52-->[androidx.emoji2:emoji2:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\fe7b484d3449a9bfe96352d2444209ac\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+53            android:name="androidx.startup.InitializationProvider"
+53-->[androidx.emoji2:emoji2:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\fe7b484d3449a9bfe96352d2444209ac\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+54            android:authorities="com.example.virtulcat.androidx-startup"
+54-->[androidx.emoji2:emoji2:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\fe7b484d3449a9bfe96352d2444209ac\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+55            android:exported="false" >
+55-->[androidx.emoji2:emoji2:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\fe7b484d3449a9bfe96352d2444209ac\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+56            <meta-data
+56-->[androidx.emoji2:emoji2:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\fe7b484d3449a9bfe96352d2444209ac\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+57                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+57-->[androidx.emoji2:emoji2:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\fe7b484d3449a9bfe96352d2444209ac\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+58                android:value="androidx.startup" />
+58-->[androidx.emoji2:emoji2:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\fe7b484d3449a9bfe96352d2444209ac\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+59            <meta-data
+59-->[androidx.lifecycle:lifecycle-process:2.11.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\b8067133d08dde6254ae560de3d06303\transformed\lifecycle-process-2.11.0\AndroidManifest.xml:29:13-31:52
+60                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+60-->[androidx.lifecycle:lifecycle-process:2.11.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\b8067133d08dde6254ae560de3d06303\transformed\lifecycle-process-2.11.0\AndroidManifest.xml:30:17-78
+61                android:value="androidx.startup" />
+61-->[androidx.lifecycle:lifecycle-process:2.11.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\b8067133d08dde6254ae560de3d06303\transformed\lifecycle-process-2.11.0\AndroidManifest.xml:31:17-49
+62            <meta-data
+62-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+63                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+63-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+64                android:value="androidx.startup" />
+64-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+65        </provider>
+66
+67        <uses-library
+67-->[androidx.window:window:1.5.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\d30b873516b3fa2a8f3c55cb62fce25f\transformed\window-1.5.0\AndroidManifest.xml:23:9-25:40
+68            android:name="androidx.window.extensions"
+68-->[androidx.window:window:1.5.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\d30b873516b3fa2a8f3c55cb62fce25f\transformed\window-1.5.0\AndroidManifest.xml:24:13-54
+69            android:required="false" />
+69-->[androidx.window:window:1.5.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\d30b873516b3fa2a8f3c55cb62fce25f\transformed\window-1.5.0\AndroidManifest.xml:25:13-37
+70        <uses-library
+70-->[androidx.window:window:1.5.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\d30b873516b3fa2a8f3c55cb62fce25f\transformed\window-1.5.0\AndroidManifest.xml:26:9-28:40
+71            android:name="androidx.window.sidecar"
+71-->[androidx.window:window:1.5.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\d30b873516b3fa2a8f3c55cb62fce25f\transformed\window-1.5.0\AndroidManifest.xml:27:13-51
+72            android:required="false" />
+72-->[androidx.window:window:1.5.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\d30b873516b3fa2a8f3c55cb62fce25f\transformed\window-1.5.0\AndroidManifest.xml:28:13-37
+73
+74        <activity
+74-->[androidx.compose.ui:ui-test-manifest:1.11.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\2a5f980b0a572ee54231983be8e07de3\transformed\ui-test-manifest-1.11.0\AndroidManifest.xml:23:9-26:79
+75            android:name="androidx.activity.ComponentActivity"
+75-->[androidx.compose.ui:ui-test-manifest:1.11.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\2a5f980b0a572ee54231983be8e07de3\transformed\ui-test-manifest-1.11.0\AndroidManifest.xml:24:13-63
+76            android:exported="true"
+76-->[androidx.compose.ui:ui-test-manifest:1.11.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\2a5f980b0a572ee54231983be8e07de3\transformed\ui-test-manifest-1.11.0\AndroidManifest.xml:25:13-36
+77            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+77-->[androidx.compose.ui:ui-test-manifest:1.11.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\2a5f980b0a572ee54231983be8e07de3\transformed\ui-test-manifest-1.11.0\AndroidManifest.xml:26:13-76
+78
+79        <service
+79-->[androidx.room:room-runtime-android:2.8.4] C:\Users\annam\.gradle\caches\9.6.0\transforms\8a15e38fbf49f66335a4c7388fc55ef7\transformed\room-runtime\AndroidManifest.xml:24:9-28:63
+80            android:name="androidx.room.MultiInstanceInvalidationService"
+80-->[androidx.room:room-runtime-android:2.8.4] C:\Users\annam\.gradle\caches\9.6.0\transforms\8a15e38fbf49f66335a4c7388fc55ef7\transformed\room-runtime\AndroidManifest.xml:25:13-74
+81            android:directBootAware="true"
+81-->[androidx.room:room-runtime-android:2.8.4] C:\Users\annam\.gradle\caches\9.6.0\transforms\8a15e38fbf49f66335a4c7388fc55ef7\transformed\room-runtime\AndroidManifest.xml:26:13-43
+82            android:exported="false" />
+82-->[androidx.room:room-runtime-android:2.8.4] C:\Users\annam\.gradle\caches\9.6.0\transforms\8a15e38fbf49f66335a4c7388fc55ef7\transformed\room-runtime\AndroidManifest.xml:27:13-37
+83
+84        <receiver
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+85            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+86            android:directBootAware="false"
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+87            android:enabled="true"
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+88            android:exported="true"
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+89            android:permission="android.permission.DUMP" >
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+91                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+92            </intent-filter>
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+94                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+97                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+98            </intent-filter>
+99            <intent-filter>
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+100                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\annam\.gradle\caches\9.6.0\transforms\09b4602a3ea2e6fb3746777a171c75f1\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+101            </intent-filter>
+102        </receiver>
+103    </application>
+104
+105</manifest>
+
+Merged manifest saved to D:\unity\Android-Homework\app\build\intermediates\merged_manifest\normalDebug\processNormalDebugMainManifest\AndroidManifest.xml
+Resolve mutations for :app:processNormalDebugManifest (Thread[#230,Execution worker Thread 4,5,main]) started.
+:app:processNormalDebugManifest (Thread[#230,Execution worker Thread 4,5,main]) started.
+
+> Task :app:processNormalDebugManifest
+Caching disabled for task ':app:processNormalDebugManifest' because:
+  Build cache is disabled
+Task ':app:processNormalDebugManifest' is not up-to-date because:
+  Input property 'mainMergedManifest' file D:\unity\Android-Homework\app\build\intermediates\merged_manifest\normalDebug\processNormalDebugMainManifest\AndroidManifest.xml has changed.
+Resolve mutations for :app:processNormalDebugManifestForPackage (Thread[#230,Execution worker Thread 4,5,main]) started.
+:app:processNormalDebugManifestForPackage (Thread[#230,Execution worker Thread 4,5,main]) started.
+
+> Task :app:processNormalDebugManifestForPackage
+Caching disabled for task ':app:processNormalDebugManifestForPackage' because:
+  Build cache is disabled
+Task ':app:processNormalDebugManifestForPackage' is not up-to-date because:
+  Input property 'mergedManifests' file D:\unity\Android-Homework\app\build\intermediates\merged_manifests\normalDebug\processNormalDebugManifest\AndroidManifest.xml has changed.
+Resolve mutations for :app:processNormalDebugResources (Thread[#230,Execution worker Thread 4,5,main]) started.
+:app:processNormalDebugResources (Thread[#230,Execution worker Thread 4,5,main]) started.
+
+> Task :app:processNormalDebugResources
+Caching disabled for task ':app:processNormalDebugResources' because:
+  Build cache is disabled
+Task ':app:processNormalDebugResources' is not up-to-date because:
+  Value of input property 'useStableIds' has changed for task ':app:processNormalDebugResources'
+The input changes require a full rebuild for incremental task ':app:processNormalDebugResources'.
+AAPT2 aapt2-9.4.1-15978811-windows Daemon #0: starting
+Aapt output file D:\unity\Android-Homework\app\build\intermediates\linked_resources_binary_format\normalDebug\processNormalDebugResources\linked-resources-binary-format-normalDebug.ap_
+
+> Task :app:kspNormalDebugKotlin
+Caching disabled for task ':app:kspNormalDebugKotlin' because:
+  Build cache is disabled
+Task ':app:kspNormalDebugKotlin' is not up-to-date because:
+  Value of input property 'kspConfig.logLevel' has changed for task ':app:kspNormalDebugKotlin'
+The input changes require a full rebuild for incremental task ':app:kspNormalDebugKotlin'.
+i: [ksp] loaded provider(s): [androidx.room.RoomKspProcessor$Provider, dagger.hilt.processor.internal.uninstallmodules.KspUninstallModulesProcessor$Provider, dagger.hilt.android.processor.internal.viewmodel.KspViewModelProcessor$Provider, dagger.hilt.processor.internal.earlyentrypoint.KspEarlyEntryPointProcessor$Provider, dagger.hilt.android.processor.internal.androidentrypoint.KspAndroidEntryPointProcessor$Provider, dagger.hilt.processor.internal.definecomponent.KspDefineComponentProcessor$Provider, dagger.hilt.processor.internal.originatingelement.KspOriginatingElementProcessor$Provider, dagger.hilt.android.processor.internal.bindvalue.KspBindValueProcessor$Provider, dagger.hilt.processor.internal.root.KspComponentTreeDepsProcessor$Provider, dagger.hilt.processor.internal.root.KspRootProcessor$Provider, dagger.hilt.processor.internal.aliasof.KspAliasOfProcessor$Provider, dagger.hilt.processor.internal.aggregateddeps.KspAggregatedDepsProcessor$Provider, dagger.hilt.processor.internal.generatesrootinput.KspGeneratesRootInputProcessor$Provider, dagger.hilt.android.processor.internal.customtestapplication.KspCustomTestApplicationProcessor$Provider, dagger.internal.codegen.KspComponentProcessor$Provider]
+Resolve mutations for :app:compileNormalDebugKotlin (Thread[#231,Execution worker Thread 5,5,main]) started.
+:app:compileNormalDebugKotlin (Thread[#231,Execution worker Thread 5,5,main]) started.
+
+> Task :app:compileNormalDebugKotlin UP-TO-DATE
+file or directory 'D:\unity\Android-Homework\app\src\main\kotlin', not found
+file or directory 'D:\unity\Android-Homework\app\src\normal\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\normal\kotlin', not found
+file or directory 'D:\unity\Android-Homework\app\src\debug\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\debug\kotlin', not found
+file or directory 'D:\unity\Android-Homework\app\src\normalDebug\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\normalDebug\kotlin', not found
+file or directory 'D:\unity\Android-Homework\app\src\normal\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\debug\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\normalDebug\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\main\kotlin', not found
+file or directory 'D:\unity\Android-Homework\app\src\normal\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\normal\kotlin', not found
+file or directory 'D:\unity\Android-Homework\app\src\debug\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\debug\kotlin', not found
+file or directory 'D:\unity\Android-Homework\app\src\normalDebug\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\normalDebug\kotlin', not found
+file or directory 'D:\unity\Android-Homework\app\src\normal\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\debug\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\normalDebug\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\main\kotlin', not found
+file or directory 'D:\unity\Android-Homework\app\src\normal\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\normal\kotlin', not found
+file or directory 'D:\unity\Android-Homework\app\src\debug\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\debug\kotlin', not found
+file or directory 'D:\unity\Android-Homework\app\src\normalDebug\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\normalDebug\kotlin', not found
+file or directory 'D:\unity\Android-Homework\app\src\normal\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\debug\java', not found
+file or directory 'D:\unity\Android-Homework\app\src\normalDebug\java', not found
+Caching disabled for task ':app:compileNormalDebugKotlin' because:
+  Build cache is disabled
+Skipping task ':app:compileNormalDebugKotlin' as it is up-to-date.
+Resolve mutations for :app:compileNormalDebugJavaWithJavac (Thread[#231,Execution worker Thread 5,5,main]) started.
+Resolve mutations for :app:processNormalDebugJavaRes (Thread[#230,Execution worker Thread 4,5,main]) started.
+:app:processNormalDebugJavaRes (Thread[#230,Execution worker Thread 4,5,main]) started.
+:app:compileNormalDebugJavaWithJavac (Thread[#231,Execution worker Thread 5,5,main]) started.
+
+> Task :app:processNormalDebugJavaRes UP-TO-DATE
+file or directory 'D:\unity\Android-Homework\app\src\main\resources', not found
+file or directory 'D:\unity\Android-Homework\app\src\normal\resources', not found
+file or directory 'D:\unity\Android-Homework\app\src\debug\resources', not found
+file or directory 'D:\unity\Android-Homework\app\src\normalDebug\resources', not found
+Caching disabled for task ':app:processNormalDebugJavaRes' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:processNormalDebugJavaRes' as it is up-to-date.
+Resolve mutations for :app:mergeNormalDebugJavaResource (Thread[#230,Execution worker Thread 4,5,main]) started.
+:app:mergeNormalDebugJavaResource (Thread[#230,Execution worker Thread 4,5,main]) started.
+
+> Task :app:compileNormalDebugJavaWithJavac UP-TO-DATE
+Caching disabled for task ':app:compileNormalDebugJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':app:compileNormalDebugJavaWithJavac' as it is up-to-date.
+No compile result for :app:compileNormalDebugJavaWithJavac
+Resolve mutations for :app:hiltSyncNormalDebug (Thread[#231,Execution worker Thread 5,5,main]) started.
+:app:hiltSyncNormalDebug (Thread[#231,Execution worker Thread 5,5,main]) started.
+
+> Task :app:hiltSyncNormalDebug UP-TO-DATE
+Skipping task ':app:hiltSyncNormalDebug' as it has no actions.
+Resolve mutations for :app:hiltAggregateDepsNormalDebug (Thread[#231,Execution worker Thread 5,5,main]) started.
+:app:hiltAggregateDepsNormalDebug (Thread[#231,Execution worker Thread 5,5,main]) started.
+
+> Task :app:mergeNormalDebugJavaResource UP-TO-DATE
+Caching disabled for task ':app:mergeNormalDebugJavaResource' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:mergeNormalDebugJavaResource' as it is up-to-date.
+
+> Task :app:hiltAggregateDepsNormalDebug UP-TO-DATE
+Caching disabled for task ':app:hiltAggregateDepsNormalDebug' because:
+  Build cache is disabled
+Skipping task ':app:hiltAggregateDepsNormalDebug' as it is up-to-date.
+Resolve mutations for :app:hiltJavaCompileNormalDebug (Thread[#231,Execution worker Thread 5,5,main]) started.
+:app:hiltJavaCompileNormalDebug (Thread[#231,Execution worker Thread 5,5,main]) started.
+
+> Task :app:hiltJavaCompileNormalDebug UP-TO-DATE
+Caching disabled for task ':app:hiltJavaCompileNormalDebug' because:
+  Build cache is disabled
+  Gradle does not know how file 'build\intermediates\classes\normalDebug\hiltJavaCompileNormalDebug\hilt_aggregated_deps' was created (output property 'destinationDirectory'). Task output caching requires exclusive access to output paths to guarantee correctness (i.e. multiple tasks are not allowed to produce output in the same location).
+Skipping task ':app:hiltJavaCompileNormalDebug' as it is up-to-date.
+No compile result for :app:hiltJavaCompileNormalDebug
+Resolve mutations for :app:transformNormalDebugClassesWithAsm (Thread[#231,Execution worker Thread 5,5,main]) started.
+:app:transformNormalDebugClassesWithAsm (Thread[#231,Execution worker Thread 5,5,main]) started.
+
+> Task :app:transformNormalDebugClassesWithAsm UP-TO-DATE
+Caching disabled for task ':app:transformNormalDebugClassesWithAsm' because:
+  Build cache is disabled
+Skipping task ':app:transformNormalDebugClassesWithAsm' as it is up-to-date.
+Resolve mutations for :app:dexBuilderNormalDebug (Thread[#231,Execution worker Thread 5,5,main]) started.
+:app:dexBuilderNormalDebug (Thread[#231,Execution worker Thread 5,5,main]) started.
+
+> Task :app:dexBuilderNormalDebug FAILED
+Caching disabled for task ':app:dexBuilderNormalDebug' because:
+  Build cache is disabled
+  Gradle does not know how file 'build\intermediates\project_dex_archive\normalDebug\dexBuilderNormalDebug\out\hilt_aggregated_deps' was created (output property 'projectOutputs.dex'). Task output caching requires exclusive access to output paths to guarantee correctness (i.e. multiple tasks are not allowed to produce output in the same location).
+Task ':app:dexBuilderNormalDebug' is not up-to-date because:
+  Task has failed previously.
+The input changes require a full rebuild for incremental task ':app:dexBuilderNormalDebug'.
+Build 28c062c6-1d8d-46b2-b492-83a06da758ed is started
+AAPT2 aapt2-9.4.1-15978811-windows Daemon #0: shutdown
+Build 28c062c6-1d8d-46b2-b492-83a06da758ed is closed
+
+See the complete report at file:///D:/unity/Android-Homework/build/reports/configuration-cache/cxe3is5ficq1bdlwffwswbcrj/1keysu790fnm3q7ru67awadnf/configuration-cache-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:dexBuilderNormalDebug' (registered by plugin 'com.android.internal.application').
+> java.nio.file.AccessDeniedException: D:\unity\Android-Homework\app\build\intermediates\project_dex_archive\normalDebug\dexBuilderNormalDebug\out\com\example\virtulcat\ui\theme
+
+* Try:
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:dexBuilderNormalDebug' (registered by plugin 'com.android.internal.application').
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:135)
+	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:288)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:133)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:121)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(DefaultNodeExecutor.java:55)
+	at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.java:34)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:355)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:343)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:84)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Caused by: java.io.UncheckedIOException: java.nio.file.AccessDeniedException: D:\unity\Android-Homework\app\build\intermediates\project_dex_archive\normalDebug\dexBuilderNormalDebug\out\com\example\virtulcat\ui\theme
+	at org.gradle.internal.UncheckedException.throwAsUncheckedException(UncheckedException.java:63)
+	at org.gradle.internal.UncheckedException.throwAsUncheckedException(UncheckedException.java:42)
+	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:129)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.doExecute(IncrementalTaskAction.java:45)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.execute(IncrementalTaskAction.java:26)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:259)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:30)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:27)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:48)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:244)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:227)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:210)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:176)
+	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:167)
+	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:47)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:137)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:134)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:134)
+	at org.gradle.internal.execution.steps.ExecuteStep$Mutable.execute(ExecuteStep.java:80)
+	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:51)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:29)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutable(RemovePreviousOutputsStep.java:67)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutable(RemovePreviousOutputsStep.java:39)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:42)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:24)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(ResolveInputChangesStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(ResolveInputChangesStep.java:28)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:76)
+	at org.gradle.internal.Either$Right.fold(Either.java:176)
+	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:74)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:49)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable(StoreExecutionStateStep.java:46)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable(StoreExecutionStateStep.java:35)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.executeDelegate(ResolveMutableCachingStateStep.java:70)
+	at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.executeDelegate(ResolveMutableCachingStateStep.java:32)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:69)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:37)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(ResolveChangesStep.java:63)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(ResolveChangesStep.java:34)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(ValidateStep.java:79)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(ValidateStep.java:65)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:105)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.execute(ValidateStep.java:65)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.executeMutable(CaptureMutableStateBeforeExecutionStep.java:86)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.execute(CaptureMutableStateBeforeExecutionStep.java:65)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.execute(CaptureMutableStateBeforeExecutionStep.java:45)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeWithNonEmptySources(SkipEmptyMutableWorkStep.java:210)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutable(SkipEmptyMutableWorkStep.java:85)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutable(SkipEmptyMutableWorkStep.java:53)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.executeMutable(LoadPreviousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.executeMutable(LoadPreviousExecutionStateStep.java:23)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(HandleStaleOutputsStep.java:77)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(HandleStaleOutputsStep.java:43)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$executeMutable$0(AssignMutableWorkspaceStep.java:34)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:305)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMutable(AssignMutableWorkspaceStep.java:30)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMutable(AssignMutableWorkspaceStep.java:21)
+	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:56)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:38)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:68)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:132)
+	... 30 more
+Caused by: java.nio.file.AccessDeniedException: D:\unity\Android-Homework\app\build\intermediates\project_dex_archive\normalDebug\dexBuilderNormalDebug\out\com\example\virtulcat\ui\theme
+	at com.android.utils.PathUtils.deleteRecursivelyIfExists(PathUtils.java:106)
+	at com.android.utils.PathUtils.deleteRecursivelyIfExists(PathUtils.java:65)
+	at com.android.utils.PathUtils.deleteRecursivelyIfExists(PathUtils.java:65)
+	at com.android.utils.PathUtils.deleteRecursivelyIfExists(PathUtils.java:65)
+	at com.android.utils.PathUtils.deleteRecursivelyIfExists(PathUtils.java:65)
+	at com.android.utils.FileUtils.deleteRecursivelyIfExists(FileUtils.java:393)
+	at com.android.utils.FileUtils.deletePath(FileUtils.java:83)
+	at com.android.utils.FileUtils.deleteDirectoryContents(FileUtils.java:98)
+	at com.android.build.gradle.internal.tasks.NonIncrementalTaskKt.cleanUpTaskOutputs(NonIncrementalTask.kt:64)
+	at com.android.build.gradle.internal.tasks.NewIncrementalTask$taskAction$$inlined$recordTaskAction$1.invoke(BaseTask.kt:73)
+	at com.android.build.gradle.internal.tasks.Blocks.recordSpan(Blocks.java:51)
+	at com.android.build.gradle.internal.tasks.NewIncrementalTask.taskAction(NewIncrementalTask.kt:64)
+	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+	... 130 more
+
+
+BUILD FAILED in 12s
+39 actionable tasks: 6 executed, 33 up-to-date
+Watched directory hierarchies: [D:\unity\Android-Homework]
+Configuration cache entry stored.
+Configuration Cache (D:\unity\Android-Homework\.gradle\configuration-cache) [subdir: D:\unity\Android-Homework\.gradle\configuration-cache\7bf724de-41f9-4b0e-b4ac-33da09b45838] cleanup deleted 8 files/directories.
