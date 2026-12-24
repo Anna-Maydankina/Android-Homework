@@ -54,6 +54,12 @@ class CatRepository @Inject constructor(
         }
     }
 
+    fun observeAllCats(): Flow<List<Cat>> {
+        return catDao.observeAllCats().map { entities ->
+            entities.map { it.toCat() }
+        }
+    }
+
     fun observeCareEvents(catId: Int): Flow<List<CatCareEventEntity>> {
         return catCareEventDao.observeEvents(catId)
     }
@@ -63,14 +69,14 @@ class CatRepository @Inject constructor(
     }
 
     suspend fun addCat(): Int {
-        val number = catDao.getCatCount() + 1
         val newCat = CatEntity(
-            name = "Котик $number",
+            name = "",
             hunger = start_hunger,
             energy = start_energy,
             happiness = start_happiness
         )
-        return catDao.insertCat(newCat).toInt()
+
+        return catDao.insertCatWithGeneratedName(newCat)
     }
 
     suspend fun removeCat(id: Int) {
@@ -84,30 +90,24 @@ class CatRepository @Inject constructor(
         actionName: String,
         action: (Cat) -> Cat
     ) {
-        val oldCat = catDao.getCatById(catId) ?: return
-        val changedCat = action(oldCat.toCat())
-        val updatedCat = oldCat.copy(
-            name = changedCat.name,
-            hunger = changedCat.hunger,
-            energy = changedCat.energy,
-            happiness = changedCat.happiness
-        )
-
-        val event = CatCareEventEntity(
+        catDao.updateCatAndAddEvent(
             catId = catId,
-            action = actionName,
-            createdAt = System.currentTimeMillis(),
-            hungerAfter = updatedCat.hunger,
-            energyAfter = updatedCat.energy,
-            happinessAfter = updatedCat.happiness
-        )
+            actionName = actionName,
+            createdAt = System.currentTimeMillis()
+        ) { oldCat ->
+            val changedCat = action(oldCat.toCat())
 
-        catDao.updateCatAndAddEvent(updatedCat, event)
+            oldCat.copy(
+                name = changedCat.name,
+                hunger = changedCat.hunger,
+                energy = changedCat.energy,
+                happiness = changedCat.happiness
+            )
+        }
     }
 
     suspend fun updateCatNote(catId: Int, note: String) {
-        val cat = catDao.getCatById(catId) ?: return
-        catDao.updateCat(cat.copy(note = note))
+        catDao.updateCatNote(catId, note)
     }
 
     fun observeCachedFact(): Flow<CatFactCacheEntity?> {

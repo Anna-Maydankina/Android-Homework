@@ -1,4 +1,3 @@
-
 package com.example.virtulcat
 
 import android.os.Bundle
@@ -82,6 +81,7 @@ class MainActivity : ComponentActivity() {
                         entry<CatListRoute> {
                             CatListScreen(
                                 cats = uiState.cats,
+                                totalCatsCount = uiState.allCats.size,
                                 filter = uiState.filter,
                                 sort = uiState.sort,
                                 onFilterChange = catViewModel::setFilter,
@@ -98,6 +98,7 @@ class MainActivity : ComponentActivity() {
                         entry<CatDetailRoute> { route ->
                             LaunchedEffect(route.catId) {
                                 catViewModel.selectCat(route.catId)
+
                                 if (catViewModel.uiState.value.catFactState == CatFactState.Idle) {
                                     catViewModel.loadCatFact()
                                 }
@@ -146,14 +147,14 @@ fun CatScreen(
     onReloadFact: () -> Unit,
     onNoteSave: (Int, String) -> Unit
 ) {
-    val cat = uiState.cats.firstOrNull { it.id == catId }
+    val cat = uiState.allCats.firstOrNull { it.id == catId }
 
     if (cat == null) {
         Text("Котик не найден")
         return
     }
 
-    var noteText by remember(cat.id) {
+    var noteText by remember(cat.id, cat.note) {
         mutableStateOf(cat.note)
     }
 
@@ -161,7 +162,7 @@ fun CatScreen(
         mutableStateOf(false)
     }
 
-    val index = uiState.cats.indexOfFirst { it.id == catId }
+    val index = uiState.allCats.indexOfFirst { it.id == catId }
     val state = getCatState(cat)
     val catImage = getCatImage(state)
 
@@ -203,7 +204,10 @@ fun CatScreen(
             Text("⬅️ Предыдущий")
         }
 
-        Button(enabled = index < uiState.cats.lastIndex, onClick = onNext) {
+        Button(
+            enabled = index < uiState.allCats.lastIndex,
+            onClick = onNext
+        ) {
             Text("Следующий ➡️")
         }
 
@@ -285,6 +289,10 @@ fun CatScreen(
         Text("🐾 Факт о котиках")
         Spacer(modifier = Modifier.height(8.dp))
 
+        if (uiState.isFactLoading && uiState.catFactState is CatFactState.Success) {
+            Text("Загружаем новый факт...")
+        }
+
         when (val factState = uiState.catFactState) {
             is CatFactState.Idle -> Text("Нажмите кнопку, чтобы получить факт.")
             is CatFactState.Loading -> Text("Загружаем интересный факт...")
@@ -302,6 +310,7 @@ fun CatScreen(
                 "dd.MM.yyyy HH:mm",
                 Locale.getDefault()
             ).format(Date(uiState.factUpdatedAt))
+
             Text("Последнее обновление: $formattedDate")
         }
 
@@ -315,7 +324,7 @@ fun CatScreen(
 
         Button(
             onClick = onReloadFact,
-            enabled = uiState.catFactState !is CatFactState.Loading
+            enabled = !uiState.isFactLoading
         ) {
             Text("🐈 Новый факт")
         }

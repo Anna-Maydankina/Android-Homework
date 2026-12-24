@@ -61,6 +61,9 @@ abstract class CatDao {
         sort: String
     ): Flow<List<CatEntity>>
 
+    @Query("SELECT * FROM cats ORDER BY id ASC")
+    abstract fun observeAllCats(): Flow<List<CatEntity>>
+
     @Query("SELECT * FROM cats WHERE id = :id")
     abstract suspend fun getCatById(id: Int): CatEntity?
 
@@ -76,6 +79,12 @@ abstract class CatDao {
     @Update
     abstract suspend fun updateCat(cat: CatEntity)
 
+    @Query("UPDATE cats SET note = :note WHERE id = :catId")
+    abstract suspend fun updateCatNote(catId: Int, note: String)
+
+    @Query("UPDATE cats SET name = :name WHERE id = :catId")
+    abstract suspend fun updateCatName(catId: Int, name: String)
+
     @Query("DELETE FROM cats WHERE id = :id")
     abstract suspend fun deleteCat(id: Int)
 
@@ -83,11 +92,33 @@ abstract class CatDao {
     abstract suspend fun insertCareEvent(event: CatCareEventEntity)
 
     @Transaction
+    open suspend fun insertCatWithGeneratedName(cat: CatEntity): Int {
+        val id = insertCat(cat).toInt()
+        updateCatName(id, "Котик $id")
+        return id
+    }
+
+    @Transaction
     open suspend fun updateCatAndAddEvent(
-        cat: CatEntity,
-        event: CatCareEventEntity
+        catId: Int,
+        actionName: String,
+        createdAt: Long,
+        transform: (CatEntity) -> CatEntity
     ) {
-        updateCat(cat)
-        insertCareEvent(event)
+        val oldCat = getCatById(catId) ?: return
+        val updatedCat = transform(oldCat)
+
+        updateCat(updatedCat)
+
+        insertCareEvent(
+            CatCareEventEntity(
+                catId = catId,
+                action = actionName,
+                createdAt = createdAt,
+                hungerAfter = updatedCat.hunger,
+                energyAfter = updatedCat.energy,
+                happinessAfter = updatedCat.happiness
+            )
+        )
     }
 }

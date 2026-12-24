@@ -24,27 +24,29 @@ abstract class VirtualCatDatabase : RoomDatabase() {
 
         val MIGRATION_1_2 = object : Migration(1, 2) {
             override fun migrate(database: SupportSQLiteDatabase) {
-                val columns = getColumns(database, "cats")
-                if (!columns.contains("note")) {
-                    database.execSQL(
-                        "ALTER TABLE cats ADD COLUMN note TEXT NOT NULL DEFAULT ''"
-                    )
-                }
             }
         }
 
         val MIGRATION_2_3 = object : Migration(2, 3) {
             override fun migrate(database: SupportSQLiteDatabase) {
-                database.execSQL(
-                    """
-                    CREATE TABLE IF NOT EXISTS cat_facts (
-                        id INTEGER NOT NULL,
-                        fact TEXT NOT NULL,
-                        updatedAt INTEGER NOT NULL,
-                        PRIMARY KEY(id)
+                if (!getColumns(database, "cats").contains("note")) {
+                    database.execSQL(
+                        "ALTER TABLE cats ADD COLUMN note TEXT NOT NULL DEFAULT ''"
                     )
-                    """.trimIndent()
-                )
+                }
+
+                if (!tableExists(database, "cat_facts")) {
+                    database.execSQL(
+                        """
+                        CREATE TABLE cat_facts (
+                            id INTEGER NOT NULL,
+                            fact TEXT NOT NULL,
+                            updatedAt INTEGER NOT NULL,
+                            PRIMARY KEY(id)
+                        )
+                        """.trimIndent()
+                    )
+                }
 
                 database.execSQL(
                     """
@@ -61,6 +63,29 @@ abstract class VirtualCatDatabase : RoomDatabase() {
                     )
                     """.trimIndent()
                 )
+
+                if (tableExists(database, "care_events")) {
+                    val oldColumns = getColumns(database, "care_events")
+                    if (oldColumns.containsAll(
+                            setOf("id", "catId", "action", "createdAt", "hunger", "energy", "happiness")
+                        )
+                    ) {
+                        database.execSQL(
+                            """
+                            INSERT INTO cat_care_events (
+                                id, catId, action, createdAt,
+                                hungerAfter, energyAfter, happinessAfter
+                            )
+                            SELECT
+                                id, catId, action, createdAt,
+                                hunger, energy, happiness
+                            FROM care_events
+                            WHERE catId IN (SELECT id FROM cats)
+                            """.trimIndent()
+                        )
+                    }
+                    database.execSQL("DROP TABLE care_events")
+                }
 
                 database.execSQL(
                     """

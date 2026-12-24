@@ -28,6 +28,7 @@ import androidx.compose.ui.unit.dp
 @Composable
 fun CatListScreen(
     cats: List<Cat>,
+    totalCatsCount: Int,
     filter: CatFilter,
     sort: CatSort,
     onFilterChange: (CatFilter) -> Unit,
@@ -156,8 +157,17 @@ fun CatListScreen(
                             }
                         }
 
-                        Button(onClick = { onRemoveCat(cat.id) }) {
-                            Text("Удалить")
+                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                            Button(
+                                enabled = totalCatsCount > 1,
+                                onClick = { onRemoveCat(cat.id) }
+                            ) {
+                                Text("Удалить")
+                            }
+
+                            if (totalCatsCount <= 1) {
+                                Text("Нельзя удалить последнего котика")
+                            }
                         }
                     }
                 }
