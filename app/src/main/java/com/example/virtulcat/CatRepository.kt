@@ -48,8 +48,16 @@ class CatRepository @Inject constructor(
         catDao.insertCats(initialCats)
     }
 
-    fun observeCats(filter: CatFilter, sort: CatSort): Flow<List<Cat>> {
-        return catDao.observeCats(filter.name, sort.name).map { entities ->
+    fun observeCats(
+        searchQuery: String,
+        filter: CatFilter,
+        sort: CatSort
+    ): Flow<List<Cat>> {
+        return catDao.observeCats(
+            searchQuery = searchQuery,
+            filter = filter.name,
+            sort = sort.name
+        ).map { entities ->
             entities.map { it.toCat() }
         }
     }
@@ -58,6 +66,16 @@ class CatRepository @Inject constructor(
         return catDao.observeAllCats().map { entities ->
             entities.map { it.toCat() }
         }
+    }
+
+    fun observeCat(id: Int): Flow<Cat?> {
+        return catDao.observeCat(id).map { entity ->
+            entity?.toCat()
+        }
+    }
+
+    fun observeCatSummary(): Flow<CatSummary> {
+        return catDao.observeCatSummary()
     }
 
     fun observeCareEvents(catId: Int): Flow<List<CatCareEventEntity>> {

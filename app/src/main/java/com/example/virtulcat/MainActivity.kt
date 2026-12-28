@@ -1,6 +1,8 @@
+
 package com.example.virtulcat
 
 import android.os.Bundle
+import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -18,6 +20,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -26,8 +29,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.lifecycle.viewmodel.navigation3.rememberViewModelStoreNavEntryDecorator
 import androidx.navigation3.runtime.NavKey
@@ -60,6 +66,62 @@ class MainActivity : ComponentActivity() {
                 val catViewModel: CatViewModel = viewModel()
                 val uiState by catViewModel.uiState.collectAsState()
                 val backStack = rememberNavBackStack(CatListRoute)
+                val context = LocalContext.current
+
+                var isAppInForeground by remember {
+                    mutableStateOf(
+                        lifecycle.currentState.isAtLeast(
+                            Lifecycle.State.STARTED
+                        )
+                    )
+                }
+
+                DisposableEffect(lifecycle) {
+                    val observer = LifecycleEventObserver { _, event ->
+                        when (event) {
+                            Lifecycle.Event.ON_START -> {
+                                isAppInForeground = true
+                            }
+
+                            Lifecycle.Event.ON_STOP -> {
+                                isAppInForeground = false
+                            }
+
+                            else -> Unit
+                        }
+                    }
+
+                    lifecycle.addObserver(observer)
+
+                    onDispose {
+                        lifecycle.removeObserver(observer)
+                    }
+                }
+
+                LaunchedEffect(Unit) {
+                    catViewModel.events.collect { message ->
+                        Toast.makeText(
+                            context,
+                            message,
+                            Toast.LENGTH_SHORT
+                        ).show()
+                    }
+                }
+
+                val isListVisible =
+                    backStack.lastOrNull() is CatListRoute &&
+                            isAppInForeground
+
+                LaunchedEffect(isListVisible) {
+                    catViewModel.setListVisible(isListVisible)
+
+                    if (
+                        isListVisible &&
+                        catViewModel.uiState.value.catFactState is CatFactState.Idle
+                    ) {
+                        catViewModel.loadCatFact()
+                    }
+                }
 
                 val handleBack: () -> Unit = {
                     if (backStack.size > 1) {
@@ -82,8 +144,11 @@ class MainActivity : ComponentActivity() {
                             CatListScreen(
                                 cats = uiState.cats,
                                 totalCatsCount = uiState.allCats.size,
+                                catSummary = uiState.catSummary,
                                 filter = uiState.filter,
                                 sort = uiState.sort,
+                                searchQuery = uiState.searchQuery,
+                                onSearchChange = catViewModel::setSearchQuery,
                                 onFilterChange = catViewModel::setFilter,
                                 onSortChange = catViewModel::setSort,
                                 onCatClick = { catId ->
@@ -91,7 +156,12 @@ class MainActivity : ComponentActivity() {
                                     backStack.add(CatDetailRoute(catId))
                                 },
                                 onAddCat = catViewModel::addCat,
-                                onRemoveCat = catViewModel::removeCat
+                                onRemoveCat = catViewModel::removeCat,
+                                catFactState = uiState.catFactState,
+                                factUpdatedAt = uiState.factUpdatedAt,
+                                isFactStale = uiState.isFactStale,
+                                isFactLoading = uiState.isFactLoading,
+                                factErrorMessage = uiState.factErrorMessage
                             )
                         }
 
@@ -99,7 +169,9 @@ class MainActivity : ComponentActivity() {
                             LaunchedEffect(route.catId) {
                                 catViewModel.selectCat(route.catId)
 
-                                if (catViewModel.uiState.value.catFactState == CatFactState.Idle) {
+                                if (
+                                    catViewModel.uiState.value.catFactState is CatFactState.Idle
+                                ) {
                                     catViewModel.loadCatFact()
                                 }
                             }
@@ -109,13 +181,17 @@ class MainActivity : ComponentActivity() {
                                 catId = route.catId,
                                 onPrevious = {
                                     catViewModel.selectPreviousCat()
-                                    val newCatId = catViewModel.uiState.value.selectedCatId
-                                    backStack[backStack.lastIndex] = CatDetailRoute(newCatId)
+                                    val newCatId =
+                                        catViewModel.uiState.value.selectedCatId
+                                    backStack[backStack.lastIndex] =
+                                        CatDetailRoute(newCatId)
                                 },
                                 onNext = {
                                     catViewModel.selectNextCat()
-                                    val newCatId = catViewModel.uiState.value.selectedCatId
-                                    backStack[backStack.lastIndex] = CatDetailRoute(newCatId)
+                                    val newCatId =
+                                        catViewModel.uiState.value.selectedCatId
+                                    backStack[backStack.lastIndex] =
+                                        CatDetailRoute(newCatId)
                                 },
                                 onFeed = catViewModel::feedSelectedCat,
                                 onPlay = catViewModel::playWithSelectedCat,
@@ -147,10 +223,24 @@ fun CatScreen(
     onReloadFact: () -> Unit,
     onNoteSave: (Int, String) -> Unit
 ) {
-    val cat = uiState.allCats.firstOrNull { it.id == catId }
+    val cat = uiState.selectedCat?.takeIf { it.id == catId }
 
     if (cat == null) {
-        Text("Котик не найден")
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(24.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.Center
+        ) {
+            Text("Котик не найден или был удалён.")
+
+            Spacer(modifier = Modifier.height(16.dp))
+
+            Button(onClick = onBack) {
+                Text("⬅️ Вернуться к списку")
+            }
+        }
         return
     }
 
@@ -178,6 +268,14 @@ fun CatScreen(
             Text("⬅️ Назад к списку")
         }
 
+        Spacer(modifier = Modifier.height(16.dp))
+
+        Text("📊 Общая сводка")
+        Text("Всего котиков: ${uiState.catSummary.totalCats}")
+        Text("Голодных котиков: ${uiState.catSummary.hungryCats}")
+
+        Spacer(modifier = Modifier.height(16.dp))
+
         Image(
             painter = painterResource(catImage),
             contentDescription = "Кот в состоянии $state"
@@ -200,12 +298,15 @@ fun CatScreen(
 
         Spacer(modifier = Modifier.height(24.dp))
 
-        Button(enabled = index > 0, onClick = onPrevious) {
+        Button(
+            enabled = index > 0,
+            onClick = onPrevious
+        ) {
             Text("⬅️ Предыдущий")
         }
 
         Button(
-            enabled = index < uiState.allCats.lastIndex,
+            enabled = index >= 0 && index < uiState.allCats.lastIndex,
             onClick = onNext
         ) {
             Text("Следующий ➡️")
@@ -213,7 +314,10 @@ fun CatScreen(
 
         Spacer(modifier = Modifier.height(16.dp))
 
-        Button(enabled = cat.hunger < 100, onClick = onFeed) {
+        Button(
+            enabled = cat.hunger < 100,
+            onClick = onFeed
+        ) {
             Text("🍚 Покормить")
         }
 
@@ -224,7 +328,10 @@ fun CatScreen(
             Text("🧶 Поиграть")
         }
 
-        Button(enabled = cat.energy < 100, onClick = onSleep) {
+        Button(
+            enabled = cat.energy < 100,
+            onClick = onSleep
+        ) {
             Text("😴 Поспать")
         }
 
@@ -289,13 +396,16 @@ fun CatScreen(
         Text("🐾 Факт о котиках")
         Spacer(modifier = Modifier.height(8.dp))
 
-        if (uiState.isFactLoading && uiState.catFactState is CatFactState.Success) {
+        if (
+            uiState.isFactLoading &&
+            uiState.catFactState is CatFactState.Success
+        ) {
             Text("Загружаем новый факт...")
         }
 
         when (val factState = uiState.catFactState) {
             is CatFactState.Idle -> Text("Нажмите кнопку, чтобы получить факт.")
-            is CatFactState.Loading -> Text("Загружаем интересный факт...")
+            is CatFactState.Loading -> Text("Загружаем интересный факт.")
             is CatFactState.Success -> {
                 Text(
                     text = factState.fact,
@@ -318,7 +428,9 @@ fun CatScreen(
             Text("Данные могут быть устаревшими.")
         }
 
-        uiState.factErrorMessage?.let { Text(it) }
+        uiState.factErrorMessage?.let {
+            Text(it)
+        }
 
         Spacer(modifier = Modifier.height(8.dp))
 

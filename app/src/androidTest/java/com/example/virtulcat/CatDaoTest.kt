@@ -1,3 +1,4 @@
+
 package com.example.virtulcat
 
 import android.content.Context
@@ -37,7 +38,7 @@ class CatDaoTest {
 
     @Test
     fun filtersAndSortsSeveralDozenCatsInDatabase() = runBlocking {
-        val cats = (1.. fortyCats).map { number ->
+        val cats = (1..fortyCats).map { number ->
             CatEntity(
                 id = number,
                 name = "Котик $number",
@@ -50,23 +51,26 @@ class CatDaoTest {
         catDao.insertCats(cats)
 
         val allCats = catDao.observeCats(
-            CatFilter.ALL.name,
-            CatSort.NAME.name
+            searchQuery = "",
+            filter = CatFilter.ALL.name,
+            sort = CatSort.NAME.name
         ).first()
 
         assertEquals(40, allCats.size)
 
         val hungryCats = catDao.observeCats(
-            CatFilter.HUNGRY.name,
-            CatSort.NAME.name
+            searchQuery = "",
+            filter = CatFilter.HUNGRY.name,
+            sort = CatSort.NAME.name
         ).first()
 
         assertEquals(29, hungryCats.size)
         assertTrue(hungryCats.all { it.hunger < 30 })
 
         val sortedByHunger = catDao.observeCats(
-            CatFilter.ALL.name,
-            CatSort.HUNGER.name
+            searchQuery = "",
+            filter = CatFilter.ALL.name,
+            sort = CatSort.HUNGER.name
         ).first()
 
         assertEquals(40, sortedByHunger.first().hunger)

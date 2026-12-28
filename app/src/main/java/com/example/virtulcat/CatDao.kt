@@ -15,37 +15,40 @@ abstract class CatDao {
         """
         SELECT * FROM cats
         WHERE
-            (:filter = 'ALL')
-            OR (
-                :filter = 'HAPPY'
-                AND hunger >= 70
-                AND energy >= 70
-                AND happiness >= 70
-            )
-            OR (
-                :filter = 'HUNGRY'
-                AND hunger < 30
-                AND energy >= 30
-                AND happiness >= 30
-            )
-            OR (
-                :filter = 'TIRED'
-                AND energy < 30
-                AND hunger >= 30
-                AND happiness >= 30
-            )
-            OR (
-                :filter = 'SAD'
-                AND happiness < 30
-                AND hunger >= 30
-                AND energy >= 30
-            )
-            OR (
-                :filter = 'BAD'
-                AND (
-                    (hunger < 30 AND energy < 30)
-                    OR (hunger < 30 AND happiness < 30)
-                    OR (energy < 30 AND happiness < 30)
+            (:searchQuery = '' OR LOWER(name) LIKE '%' || LOWER(:searchQuery) || '%')
+            AND (
+                (:filter = 'ALL')
+                OR (
+                    :filter = 'HAPPY'
+                    AND hunger >= 70
+                    AND energy >= 70
+                    AND happiness >= 70
+                )
+                OR (
+                    :filter = 'HUNGRY'
+                    AND hunger < 30
+                    AND energy >= 30
+                    AND happiness >= 30
+                )
+                OR (
+                    :filter = 'TIRED'
+                    AND energy < 30
+                    AND hunger >= 30
+                    AND happiness >= 30
+                )
+                OR (
+                    :filter = 'SAD'
+                    AND happiness < 30
+                    AND hunger >= 30
+                    AND energy >= 30
+                )
+                OR (
+                    :filter = 'BAD'
+                    AND (
+                        (hunger < 30 AND energy < 30)
+                        OR (hunger < 30 AND happiness < 30)
+                        OR (energy < 30 AND happiness < 30)
+                    )
                 )
             )
         ORDER BY
@@ -57,12 +60,36 @@ abstract class CatDao {
         """
     )
     abstract fun observeCats(
+        searchQuery: String,
         filter: String,
         sort: String
     ): Flow<List<CatEntity>>
 
     @Query("SELECT * FROM cats ORDER BY id ASC")
     abstract fun observeAllCats(): Flow<List<CatEntity>>
+
+    @Query("SELECT * FROM cats WHERE id = :id LIMIT 1")
+    abstract fun observeCat(id: Int): Flow<CatEntity?>
+
+    @Query(
+        """
+        SELECT
+            COUNT(*) AS totalCats,
+            COALESCE(
+                SUM(
+                    CASE
+                        WHEN hunger < 30
+                        AND energy >= 30
+                        AND happiness >= 30
+                        THEN 1
+                        ELSE 0
+                    END
+                ), 0
+            ) AS hungryCats
+        FROM cats
+        """
+    )
+    abstract fun observeCatSummary(): Flow<CatSummary>
 
     @Query("SELECT * FROM cats WHERE id = :id")
     abstract suspend fun getCatById(id: Int): CatEntity?

@@ -36,3 +36,8 @@ fun getCatState(cat: Cat): CatState {
 
     return CatState.Normal
 }
+data class CatSummary(
+    val totalCats: Int,
+    val hungryCats: Int
+)
+
